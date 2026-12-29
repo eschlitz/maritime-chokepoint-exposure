@@ -1,0 +1,34 @@
+DATA SOURCES
+============
+
+Dataset:   Maritime chokepoint dependencies and systemic risks
+Authors:   Jasper Verschuur, Jim W. Hall
+Link:      https://doi.org/10.5281/zenodo.19663059
+Licence:   Creative Commons Attribution 4.0 (CC BY 4.0)
+Period:    based on 2022 trade data
+
+Related paper:
+Verschuur, J., Lumma, J. and Hall, J. W. (2025), Systemic impacts of disruptions
+at maritime chokepoints, Nature Communications.
+https://www.nature.com/articles/s41467-025-65403-w
+
+FILES (in data/raw/, unchanged)
+
+- country_import_dependency.csv
+- country_export_dependency.csv
+
+VARIABLES
+
+iso3                                        country code
+canal                                       chokepoint
+q, v                                        total trade: quantity, value
+q_sea_predict, v_sea_predict                estimated maritime trade
+q_canal, v_canal                            trade through the chokepoint
+share_canal_q_mar, share_canal_v_mar        share of maritime trade
+share_canal_q_trade, share_canal_v_trade    share of total trade
+
+NOTES
+
+- Use the version linked above. The authors state that it corrects an error in
+  the import and export dependencies published earlier.
+- The dataset includes other files that are not used here.
